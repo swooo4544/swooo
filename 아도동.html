@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>블로그 UI</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* 상단바 */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.header .title {
+  font-weight: bold;
+}
+
+/* 본문 */
+.container {
+  padding: 20px;
+  background: white;
+}
+
+.category {
+  color: #888;
+  font-size: 14px;
+}
+
+.main-title {
+  font-size: 26px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+/* 작성자 */
+.author {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.author-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #ddd;
+}
+
+.profile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 버튼 */
+.follow-btn {
+  border: 1px solid #00c73c;
+  color: #00c73c;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* 본문 텍스트 */
+.content {
+  font-size: 20px;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+/* 이미지 */
+
+
+/* 하단 카드 */
+.card {
+  margin: 20px;
+  padding: 15px;
+  background: white;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.green-btn {
+  background: #00c73c;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- 상단 -->
+<div class="header">
+  <div>blog</div>
+  <div class="title">경찰청 실종아동찾기센터</div>
+  <div>☰</div>
+</div>
+
+<!-- 본문 -->
+<div class="container">
+  <div class="category">실종경보</div>
+  <div class="main-title">실종경보(김지환)</div>
+
+  <div class="author">
+    <div class="author-left">
+      <div class="profile">
+        <img src="https://blogpfthumb-phinf.pstatic.net/20210805_231/safe182pol_1628154575510GFv9l_PNG/182.png">
+      </div>
+      <div>
+        <div>실종아동찾기센터 ✔</div>
+        <div style="font-size:12px; color:#888;">2026. 5. 23.</div>
+      </div>
+    </div>
+    <div class="follow-btn">+ 이웃추가</div>
+  </div>
+
+  <div class="content">
+    수성구 주민인 김지환씨(남,52.3세)를 찾습니다.  
+    160cm, 50kg, 검정 커버낫 후드, 검정 반바지, 아디다스
+   <div style="font-size:24px; font-weight:bold; margin-top:10px;">
+    대구청 대구강북경찰서<br>
+    실종수사팀  010-4542-7309
+  </div>
+</div>
+
+    <img src="https://i.imgur.com/T7LhlfZ.jpeg"
+    style="width:100%; border-radius:10px;">
+    <img src="https://i.imgur.com/Pb4OYNT.png"
+    style="width:100%; border-radius:10px;">
+    <img src="https://i.imgur.com/gND4qMF.jpeg"
+    style="width:100%; border-radius:10px;">
+  </div>
+</div>
+
+<!-- 하단 카드 -->
+<div class="card">
+  <div>
+    <div><b>실종아동찾기센터</b></div>
+    <div style="font-size:13px; color:#888;">공식 블로그입니다.</div>
+  </div>
+  <div class="green-btn">이웃추가</div>
+</div>
+
+</body>
+</html>
